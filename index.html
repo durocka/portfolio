@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+/* FONT */
+@font-face {
+  font-family: "JBlack";
+  src: url("JBLACK.TTF");
+}
+
+/* BODY */
+body {
+  background: black;
+  margin: 0;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* SIDES */
+.side {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 140px;
+
+  background-image: url("deco.png");
+  background-repeat: repeat-y;
+  background-position: center;
+  background-size: contain;
+
+  pointer-events: none;
+}
+
+.side.left { left: 0; }
+.side.right { right: 0; }
+
+/* TITLE */
+.title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* ROSES */
+.rose {
+  width: 100px;
+  height: auto;
+  display: block;
+
+  filter: none;
+
+}
+
+/* NAME */
+h1 {
+  font-family: "JBlack";
+  font-size: 80px;
+  margin: 0;
+
+  color: transparent;
+  -webkit-text-stroke: 0.5px #f5f5f5;
+}
+
+/* ABOUT */
+.about {
+  margin-top: 20px;
+  text-align: center;
+  max-width: 600px;
+}
+
+.about h2 {
+  font-family: Times New Roman, serif;
+  font-style: italic;
+  color: #1028a8;
+
+  animation: tickTock 1s infinite steps(1, end);
+}
+
+.about p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  color: #ffffff;
+}
+
+/* SECTIONS */
+.section {
+  margin-top: 20px;
+  text-align: center;
+  max-width: 600px;
+}
+
+.section h2 {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 20px;
+  color: #ff0f24;
+  text-decoration: underline;
+
+text-shadow:
+   0 0 6px rgba(0, 0, 0, 0.9),
+    0 0 12px rgba(0, 0, 0, 0.6);
+}
+
+
+@keyframes tickTock {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+.section p {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+.section a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.section a:hover {
+  text-decoration: underline;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- SIDES -->
+<div class="side left"></div>
+<div class="side right"></div>
+
+<!-- TITLE -->
+<div class="title">
+  <img src="rosa dx.gif" class="rose">
+  <h1>Sara Ricciardi</h1>
+  <img src="rosasx.gif" class="rose">
+</div>
+
+<!-- ABOUT -->
+<div class="about">
+  <h2>ABOUT ME</h2>
+  <p>
+    Sara Ricciardi was born in Taranto, Italy, in 2001. She is a graduate in Gender Studies with an interest in digital aesthetics and internet culture.
+  </p>
+</div>
+
+<!-- PUBLICATION -->
+<div class="section">
+  <h2>Publications</h2>
+  <p>
+  <a href="https://raco.cat/index.php/Dynamis/article/view/980000002452" target="_blank">
+    Ricciardi, Sara. “Michael Sappol. Queer Anatomies: Aesthetics and Desire in the Anatomical Image, 1700–1900. Bloomsbury Publishing, 2024, 280 pp., ISBN 9781350400894.” Dynamis: Acta Hispanica ad Medicinae Scientiarumque Historiam Illustrandam, vol. 45, no. 2, 2025, pp. 619–621.
+  </p>
+</div>
+
+<!-- PRESENTATIONS -->
+<div class="section">
+  <h2>Presentations</h2>
+  <p>
+    <a href="https://canva.link/5ciz94frodpuus8" target="_blank">The Medicalization of Beauty: The Case of Ozempic</a><br>
+    <a href="https://canva.link/j1b8k6g8mczuscz" target="_blank">Gore, Girlhood and Postfeminism: Rethinking Femininity in the Digital Age</a><br>
+    <a href="https://canva.link/5dmyqppm0wmr5yd" target="_blank">Queer Anatomies: Aesthetic and Desire in the Anatomical Image, 1700–1900</a><br>
+    <a href="https://docs.google.com/presentation/d/17xpWRh9NtaRb11ZqRN1HmRBa9CA-dIe2AM4bbXQr2Tc/edit?usp=sharing">The Convent of The Virgin Suicides</a>
+  </p>
+</div>
+
+<!-- WRITINGS -->
+<div class="section">
+  <h2>Writings</h2>
+  <p>
+    <a href="https://docs.google.com/document/d/1DkBDJDizID_2Ljd_om3sMSr3HfFOBxkiZw58R05xG1c/edit?usp=sharing">
+      Gore as a Feminist Methodology: Questioning Postfeminism through Girl Meme Culture
+    </a><br>
+
+    <a href="https://docs.google.com/document/d/1LBNyC0Z7dVTYbVF3DdlGyM-9tzY9DxAzxuCQtFvxfy8/edit?usp=sharing">
+      The Feminist?
+    </a><br>
+
+    <a href="https://docs.google.com/document/d/1Xprj2FHTmcUZkxKVYJWbBMxzyqYyhl4OU2jB4l21UyI/edit?usp=sharing">
+      Hungry Girls: Female Gaze and Counter-visuality in Raw (2016)
+    </a>
+  </p>
+</div>
+
+<!-- OTHER -->
+<div class="section">
+  <h2>Other</h2>
+  <p>
+    <a href="collage.jpg" target="_blank">Paper collage</a>
+  </p>
+</div>
+
+</body>
+</html>
